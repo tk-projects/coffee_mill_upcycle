@@ -32,11 +32,11 @@ constexpr uint32_t DISPLAY_INTERVAL_MS = 40;
 
 // Settings
 constexpr uint32_t SETTINGS_TIMEOUT_MS = 10000;
-constexpr uint32_t SETTINGS_CONFIRMATION_DURATION_MS = 1000;
+constexpr uint32_t SETTINGS_CONFIRMATION_DURATION_MS = 800;
 constexpr coffee_animation_mode DEFAULT_COFFEE_ANIMATION_MODE = coffee_animation_mode::PROGRESS;
 
 // Standard animation timing
-constexpr uint32_t COFFEE_STANDARD_INTERVAL_MS = 150;
+constexpr uint32_t COFFEE_STANDARD_INTERVAL_MS = 130;
 
 // Debug configuration
 constexpr bool ENABLE_DEBUG_MODE = true;
@@ -56,5 +56,15 @@ constexpr uint32_t MAX_STANDBY_TIMEOUT_MS = 3600000;
 constexpr uint8_t MIN_DISPLAY_BRIGHTNESS = 0;
 constexpr uint8_t MAX_DISPLAY_BRIGHTNESS = 100;
 constexpr uint8_t DISPLAY_BRIGHTNESS_STEP = 10;
+
+// Grinding completion display
+constexpr uint32_t GRINDING_FINISHED_DURATION_MS = 2500;
+
+// Animated checkmark timing
+constexpr uint32_t CHECKMARK_FIRST_STROKE_MS = 150;
+constexpr uint32_t CHECKMARK_SECOND_STROKE_MS = 300;
+
+// Animated DONE text
+constexpr uint32_t DONE_LETTER_INTERVAL_MS = 150;
 
 #endif
