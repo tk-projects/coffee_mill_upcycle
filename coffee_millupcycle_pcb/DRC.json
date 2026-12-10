@@ -1,0 +1,1095 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T11:46:54",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "coffee_millupcycle_pcb.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.05
+                    },
+                    "uuid": "1285276f-9c96-4249-9fc5-c18b83c95fef"
+                },
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 79.225
+                    },
+                    "uuid": "902f869c-a01e-45d8-b1f6-1a6791355adc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 1 [Net-(J1-Pin_1)] von J1",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 68.0
+                    },
+                    "uuid": "ec787258-4abc-41da-99e4-ef9fafb79b69"
+                },
+                {
+                    "description": "Pad 12 [Net-(J1-Pin_1)] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 74.04
+                    },
+                    "uuid": "7ee1c840-22b9-41a2-b65c-af82a75a385d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 79.225
+                    },
+                    "uuid": "902f869c-a01e-45d8-b1f6-1a6791355adc"
+                },
+                {
+                    "description": "Pad 12 [Net-(J1-Pin_1)] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 74.04
+                    },
+                    "uuid": "7ee1c840-22b9-41a2-b65c-af82a75a385d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von R3 auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 75.175
+                    },
+                    "uuid": "1cc0ef7d-d3ca-400d-b58a-9a982bb3098c"
+                },
+                {
+                    "description": "Abschnitt [Net-(J1-Pin_1)] auf F.Cu",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 73.5
+                    },
+                    "uuid": "cae19402-598b-49d9-b93a-092e61a89199"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J1-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 71.5
+                    },
+                    "uuid": "6bc6237f-d451-4d5a-a440-436fd24c71f1"
+                },
+                {
+                    "description": "Abschnitt [Net-(J1-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 175.5,
+                        "y": 79.0
+                    },
+                    "uuid": "31313588-1de3-45d0-9da2-a46bcfadbbc1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J1-Pin_1)] auf F.Cu",
+                    "pos": {
+                        "x": 174.0,
+                        "y": 66.0
+                    },
+                    "uuid": "cafacd34-fd45-41b4-a758-e497babc99cd"
+                },
+                {
+                    "description": "Durchsteckpad 1 [Net-(J1-Pin_1)] von J3",
+                    "pos": {
+                        "x": 171.0,
+                        "y": 58.0
+                    },
+                    "uuid": "f40be344-d1c6-4982-a956-e06360dc6302"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Durchsteckpad 2 [Net-(J1-Pin_1)] von J2",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 50.5
+                    },
+                    "uuid": "81420b7c-f8eb-4d82-b2aa-6f1a10ad19a4"
+                },
+                {
+                    "description": "Durchsteckpad 1 [Net-(J1-Pin_1)] von J3",
+                    "pos": {
+                        "x": 171.0,
+                        "y": 58.0
+                    },
+                    "uuid": "f40be344-d1c6-4982-a956-e06360dc6302"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 13 [/Source] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 76.58
+                    },
+                    "uuid": "4413ae5e-afae-4ff0-b4b4-27a53a7c8f96"
+                },
+                {
+                    "description": "Pad 18 [/Source] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 175.713,
+                        "y": 77.3383
+                    },
+                    "uuid": "b96224a9-bcff-4622-97a9-883ab94caa18"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Abschnitt [/Source] auf F.Cu",
+                    "pos": {
+                        "x": 170.5,
+                        "y": 50.0
+                    },
+                    "uuid": "a56284df-7cf1-4dbb-8eb0-d683e6761605"
+                },
+                {
+                    "description": "Abschnitt [/Source] auf B.Cu",
+                    "pos": {
+                        "x": 170.5,
+                        "y": 48.5
+                    },
+                    "uuid": "f77ebc2a-88b2-4eaf-a921-7a62a1f402c0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 20 [/Source] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 175.713,
+                        "y": 62.8603
+                    },
+                    "uuid": "f035e42e-4927-4e67-822e-49d65e6ce203"
+                },
+                {
+                    "description": "Durchsteckpad 2 [/Source] von J5",
+                    "pos": {
+                        "x": 179.0,
+                        "y": 57.5
+                    },
+                    "uuid": "78d54205-00a0-43d1-b60a-044495b182b4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [Net-(J4-Pin_1)] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 74.0
+                    },
+                    "uuid": "f7270aab-1f4c-493d-a41f-5c9cdb2cf70a"
+                },
+                {
+                    "description": "Pad 1 [Net-(J4-Pin_1)] von R3 auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 76.825
+                    },
+                    "uuid": "a0426898-53df-4709-9f9c-256d60f9d058"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J5-Pin_1)] auf F.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "f6ad7c76-a858-4db7-bfa5-40387405d3b0"
+                },
+                {
+                    "description": "Abschnitt [Net-(J5-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "08365f10-9b94-41a4-a8cd-cc3b6d87586e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J5-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "08365f10-9b94-41a4-a8cd-cc3b6d87586e"
+                },
+                {
+                    "description": "Pad 2 [Net-(J5-Pin_1)] von R4 auf B.Cu",
+                    "pos": {
+                        "x": 173.85,
+                        "y": 79.0
+                    },
+                    "uuid": "f663d321-f785-4a5a-9acd-d427cdd242ff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J1-Pin_1) und Net-(J5-Pin_1))",
+            "items": [
+                {
+                    "description": "Via [Net-(J1-Pin_1)] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "5c323a42-9e86-46c2-99c3-430808d66fc6"
+                },
+                {
+                    "description": "Abschnitt [Net-(J5-Pin_1)] auf F.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "f6ad7c76-a858-4db7-bfa5-40387405d3b0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J4-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 74.75
+                    },
+                    "uuid": "8b0d700d-e337-4720-a858-489a69378ab2"
+                },
+                {
+                    "description": "Via [Net-(J4-Pin_1)] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 74.0
+                    },
+                    "uuid": "f7270aab-1f4c-493d-a41f-5c9cdb2cf70a"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J5-Pin_1) und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J5-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "08365f10-9b94-41a4-a8cd-cc3b6d87586e"
+                },
+                {
+                    "description": "Via [Net-(J1-Pin_1)] auf F.Cu - B.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "5c323a42-9e86-46c2-99c3-430808d66fc6"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J1-Pin_1) und <kein Netz>)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von R3 auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 75.175
+                    },
+                    "uuid": "1cc0ef7d-d3ca-400d-b58a-9a982bb3098c"
+                },
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 74.75
+                    },
+                    "uuid": "8b0d700d-e337-4720-a858-489a69378ab2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze /Source und <kein Netz>)",
+            "items": [
+                {
+                    "description": "Abschnitt [/Source] auf B.Cu",
+                    "pos": {
+                        "x": 169.5,
+                        "y": 49.5
+                    },
+                    "uuid": "35397c5f-f0f6-45a2-bd6f-86d7ab4b7a66"
+                },
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 58.5
+                    },
+                    "uuid": "ce65f0d3-3e3a-4def-b8f3-2004606ea025"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J4-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 77.0
+                    },
+                    "uuid": "40786bae-ba1f-492d-a57f-49c45502eda6"
+                },
+                {
+                    "description": "Pad 1 [Net-(J4-Pin_1)] von R3 auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 76.825
+                    },
+                    "uuid": "a0426898-53df-4709-9f9c-256d60f9d058"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 77.0
+                    },
+                    "uuid": "40786bae-ba1f-492d-a57f-49c45502eda6"
+                },
+                {
+                    "description": "Abschnitt [Net-(J1-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 71.5
+                    },
+                    "uuid": "6bc6237f-d451-4d5a-a440-436fd24c71f1"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J4-Pin_1) und <kein Netz>)",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J4-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 74.0
+                    },
+                    "uuid": "5eb43e54-97b5-495c-a6e1-602e54253755"
+                },
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 74.75
+                    },
+                    "uuid": "8b0d700d-e337-4720-a858-489a69378ab2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J5-Pin_1) und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J5-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 78.0
+                    },
+                    "uuid": "08365f10-9b94-41a4-a8cd-cc3b6d87586e"
+                },
+                {
+                    "description": "Abschnitt [Net-(J1-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 175.5,
+                        "y": 79.0
+                    },
+                    "uuid": "31313588-1de3-45d0-9da2-a46bcfadbbc1"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J1-Pin_1) und <kein Netz>)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 79.225
+                    },
+                    "uuid": "902f869c-a01e-45d8-b1f6-1a6791355adc"
+                },
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.0
+                    },
+                    "uuid": "dea37c0a-b9b6-42b5-9c64-c8d80dfeb8b0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J1-Pin_1) und <kein Netz>)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.05
+                    },
+                    "uuid": "1285276f-9c96-4249-9fc5-c18b83c95fef"
+                },
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 76.5
+                    },
+                    "uuid": "8ed1bbc3-20f0-4ac4-8808-e62fd171d27e"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J1-Pin_1) und <kein Netz>)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.05
+                    },
+                    "uuid": "1285276f-9c96-4249-9fc5-c18b83c95fef"
+                },
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.0
+                    },
+                    "uuid": "dea37c0a-b9b6-42b5-9c64-c8d80dfeb8b0"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 166.5,
+                        "y": 60.0
+                    },
+                    "uuid": "dc530456-6163-40b5-87d0-86fceae9109a"
+                },
+                {
+                    "description": "Durchsteckpad 1 [Net-(J1-Pin_1)] von J3",
+                    "pos": {
+                        "x": 171.0,
+                        "y": 58.0
+                    },
+                    "uuid": "f40be344-d1c6-4982-a956-e06360dc6302"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 162.0,
+                        "y": 68.0
+                    },
+                    "uuid": "c13ced0d-d137-40f6-96e7-76d7eb9ad947"
+                },
+                {
+                    "description": "Durchsteckpad 1 [Net-(J1-Pin_1)] von J1",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 68.0
+                    },
+                    "uuid": "ec787258-4abc-41da-99e4-ef9fafb79b69"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J5-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 174.0,
+                        "y": 79.0
+                    },
+                    "uuid": "d7a5b31e-ac2d-47b1-aa9a-9bf80b3264fe"
+                },
+                {
+                    "description": "Pad 2 [Net-(J5-Pin_1)] von R4 auf B.Cu",
+                    "pos": {
+                        "x": 173.85,
+                        "y": 79.0
+                    },
+                    "uuid": "f663d321-f785-4a5a-9acd-d427cdd242ff"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze /Source und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [/Source] auf B.Cu",
+                    "pos": {
+                        "x": 176.0,
+                        "y": 50.5
+                    },
+                    "uuid": "44ad80d0-ddfb-42cc-a2b3-8f5c50f9658f"
+                },
+                {
+                    "description": "Durchsteckpad 2 [Net-(J1-Pin_1)] von J2",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 50.5
+                    },
+                    "uuid": "81420b7c-f8eb-4d82-b2aa-6f1a10ad19a4"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 73.5
+                    },
+                    "uuid": "15eff46c-ae06-4390-845c-f1e75f187a18"
+                },
+                {
+                    "description": "Pad 12 [Net-(J1-Pin_1)] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 74.04
+                    },
+                    "uuid": "7ee1c840-22b9-41a2-b65c-af82a75a385d"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze <kein Netz> und Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 74.5
+                    },
+                    "uuid": "021c124f-9305-46c3-bf66-723215cb572e"
+                },
+                {
+                    "description": "Pad 12 [Net-(J1-Pin_1)] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 74.04
+                    },
+                    "uuid": "7ee1c840-22b9-41a2-b65c-af82a75a385d"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Elemente, die zwei Netze kurzschließen (Netze Net-(J1-Pin_1) und <kein Netz>)",
+            "items": [
+                {
+                    "description": "Abschnitt [Net-(J1-Pin_1)] auf B.Cu",
+                    "pos": {
+                        "x": 172.5,
+                        "y": 71.5
+                    },
+                    "uuid": "6bc6237f-d451-4d5a-a440-436fd24c71f1"
+                },
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 174.0,
+                        "y": 79.0
+                    },
+                    "uuid": "d7a5b31e-ac2d-47b1-aa9a-9bf80b3264fe"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,4000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 159.5,
+                        "y": 82.0
+                    },
+                    "uuid": "07f33223-5462-476d-8556-533fb7e0e8a5"
+                },
+                {
+                    "description": "Abschnitt [/Source] auf B.Cu",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 67.0
+                    },
+                    "uuid": "7cc5f625-fc50-4ab0-b960-b1c662b742b4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,4000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 159.5,
+                        "y": 82.0
+                    },
+                    "uuid": "07f33223-5462-476d-8556-533fb7e0e8a5"
+                },
+                {
+                    "description": "Abschnitt [/Source] auf B.Cu",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 73.5
+                    },
+                    "uuid": "2a08d152-28e4-4e3c-882a-3300d974ed0d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Platinenkanten-Freiraum-Verstoß (Einschränkungen aus Platinenkonfiguration zum Rand Freiraum 0,5000 mm; tatsächlich 0,4000 mm)",
+            "items": [
+                {
+                    "description": "Abschnitt auf Edge.Cuts",
+                    "pos": {
+                        "x": 159.5,
+                        "y": 82.0
+                    },
+                    "uuid": "07f33223-5462-476d-8556-533fb7e0e8a5"
+                },
+                {
+                    "description": "Abschnitt [/Source] auf B.Cu",
+                    "pos": {
+                        "x": 162.5,
+                        "y": 75.5
+                    },
+                    "uuid": "7b0b9770-9e63-45a9-9542-48aa60be17a4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 162.0,
+                        "y": 68.0
+                    },
+                    "uuid": "c13ced0d-d137-40f6-96e7-76d7eb9ad947"
+                },
+                {
+                    "description": "Durchsteckpad 1 [Net-(J1-Pin_1)] von J1",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 68.0
+                    },
+                    "uuid": "ec787258-4abc-41da-99e4-ef9fafb79b69"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rückseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 77.0
+                    },
+                    "uuid": "40786bae-ba1f-492d-a57f-49c45502eda6"
+                },
+                {
+                    "description": "Pad 1 [Net-(J4-Pin_1)] von R3 auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 76.825
+                    },
+                    "uuid": "a0426898-53df-4709-9f9c-256d60f9d058"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rückseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [/Source] auf B.Cu",
+                    "pos": {
+                        "x": 176.0,
+                        "y": 50.5
+                    },
+                    "uuid": "44ad80d0-ddfb-42cc-a2b3-8f5c50f9658f"
+                },
+                {
+                    "description": "Durchsteckpad 2 [Net-(J1-Pin_1)] von J2",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 50.5
+                    },
+                    "uuid": "81420b7c-f8eb-4d82-b2aa-6f1a10ad19a4"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rückseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 74.75
+                    },
+                    "uuid": "8b0d700d-e337-4720-a858-489a69378ab2"
+                },
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von R3 auf B.Cu",
+                    "pos": {
+                        "x": 171.5,
+                        "y": 75.175
+                    },
+                    "uuid": "1cc0ef7d-d3ca-400d-b58a-9a982bb3098c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 166.5,
+                        "y": 60.0
+                    },
+                    "uuid": "dc530456-6163-40b5-87d0-86fceae9109a"
+                },
+                {
+                    "description": "Durchsteckpad 1 [Net-(J1-Pin_1)] von J3",
+                    "pos": {
+                        "x": 171.0,
+                        "y": 58.0
+                    },
+                    "uuid": "f40be344-d1c6-4982-a956-e06360dc6302"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 73.5
+                    },
+                    "uuid": "15eff46c-ae06-4390-845c-f1e75f187a18"
+                },
+                {
+                    "description": "Pad 12 [Net-(J1-Pin_1)] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 74.04
+                    },
+                    "uuid": "7ee1c840-22b9-41a2-b65c-af82a75a385d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.0
+                    },
+                    "uuid": "dea37c0a-b9b6-42b5-9c64-c8d80dfeb8b0"
+                },
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C1 auf F.Cu",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 79.225
+                    },
+                    "uuid": "902f869c-a01e-45d8-b1f6-1a6791355adc"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.0
+                    },
+                    "uuid": "dea37c0a-b9b6-42b5-9c64-c8d80dfeb8b0"
+                },
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.05
+                    },
+                    "uuid": "1285276f-9c96-4249-9fc5-c18b83c95fef"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 76.5
+                    },
+                    "uuid": "8ed1bbc3-20f0-4ac4-8808-e62fd171d27e"
+                },
+                {
+                    "description": "Pad 2 [Net-(J1-Pin_1)] von C2 auf F.Cu",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 79.05
+                    },
+                    "uuid": "1285276f-9c96-4249-9fc5-c18b83c95fef"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf F.Cu",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 74.5
+                    },
+                    "uuid": "021c124f-9305-46c3-bf66-723215cb572e"
+                },
+                {
+                    "description": "Pad 12 [Net-(J1-Pin_1)] von U1 auf F.Cu",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 74.04
+                    },
+                    "uuid": "7ee1c840-22b9-41a2-b65c-af82a75a385d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rückseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen",
+            "items": [
+                {
+                    "description": "Abschnitt [<no net>] auf B.Cu",
+                    "pos": {
+                        "x": 174.0,
+                        "y": 79.0
+                    },
+                    "uuid": "d7a5b31e-ac2d-47b1-aa9a-9bf80b3264fe"
+                },
+                {
+                    "description": "Pad 2 [Net-(J5-Pin_1)] von R4 auf B.Cu",
+                    "pos": {
+                        "x": 173.85,
+                        "y": 79.0
+                    },
+                    "uuid": "f663d321-f785-4a5a-9acd-d427cdd242ff"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}
