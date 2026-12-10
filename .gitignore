@@ -1,0 +1,15 @@
+# KiCad lock files
+~*.kicad_*
+*.lck
+
+# KiCad autosave / backup
+_autosave-*
+*-backups/
+*.bak
+
+# Local project/UI state
+*.kicad_prl
+
+# OS junk
+.DS_Store
+Thumbs.db
