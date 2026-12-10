@@ -506,7 +506,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "coffee_millupcycle_pcb.kicad_pro",
+    "filename": "coffee_mill_pcb.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -699,8 +699,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "coffee_millupcycle_pcb.kicad_sch",
-        "name": "coffee_millupcycle_pcb",
+        "filename": "coffee_mill_pcb.kicad_sch",
+        "name": "coffee_mill_pcb",
         "uuid": "19136228-0862-4974-8c09-bbfd6116e876"
       }
     ],
