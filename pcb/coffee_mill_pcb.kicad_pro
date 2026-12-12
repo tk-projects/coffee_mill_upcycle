@@ -76,7 +76,112 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|185500000|59000000|47eca46f-7eab-48a0-b422-46cc53a51670|00000000-0000-0000-0000-000000000000",
+          "Intentional local footprint modification. Courtyard added to account for mounting screw clearance. Drill diameter and pad geometry remain unchanged."
+        ],
+        [
+          "pth_inside_courtyard|180850000|49350000|3e85dff3-a7fa-4a5d-aa1b-a0fd66c5ded2|5d2182d1-9308-449d-837f-a8a50343f134",
+          "Intentional courtyard violation: J6 consists of unpopulated through-hole test pads accessible from the opposite side of J2. No protruding component leads are permitted."
+        ],
+        [
+          "pth_inside_courtyard|180850000|51350000|a0825cec-0574-411c-b5dd-d4c7a9eefab2|5d2182d1-9308-449d-837f-a8a50343f134",
+          "Intentional courtyard violation: J6 consists of unpopulated through-hole test pads accessible from the opposite side of J2. No protruding component leads are permitted."
+        ],
+        [
+          "pth_inside_courtyard|180850000|53350000|8804efc6-3bb0-4427-ad58-187005e7a8b1|5d2182d1-9308-449d-837f-a8a50343f134",
+          "Intentional courtyard violation: J6 consists of unpopulated through-hole test pads accessible from the opposite side of J2. No protruding component leads are permitted."
+        ],
+        [
+          "silk_over_copper|168219000|62987300|b7b00e7c-0ee5-4350-8082-89796408ca2e|fc4ec678-8a1b-4f2e-bd74-8a8a55ceba76",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|63380000|0f3908c5-5893-4579-8956-07011f3ac0e7|fc4ec678-8a1b-4f2e-bd74-8a8a55ceba76",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|65920000|0f3908c5-5893-4579-8956-07011f3ac0e7|41736f70-6e8d-49bf-ac9f-9ea35eb98ecb",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|68460000|0f3908c5-5893-4579-8956-07011f3ac0e7|32ed2726-1464-433a-bcab-2bddbcb5f2a8",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|71000000|0f3908c5-5893-4579-8956-07011f3ac0e7|a3ea2610-1b58-48d4-9541-9c4b8d752a2f",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|73540000|0f3908c5-5893-4579-8956-07011f3ac0e7|7ee1c840-22b9-41a2-b65c-af82a75a385d",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|76080000|0f3908c5-5893-4579-8956-07011f3ac0e7|4413ae5e-afae-4ff0-b4b4-27a53a7c8f96",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|78620000|0f3908c5-5893-4579-8956-07011f3ac0e7|e662c62a-533e-4ef1-81fe-bb34dbe53c57",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|168219000|80132300|cf889bed-1b18-4dd1-9ab6-57aa9dd1cb75|e662c62a-533e-4ef1-81fe-bb34dbe53c57",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|62987300|ad74963b-674f-4071-8487-2a3a9e45d576|52b82c3e-16c8-42ba-b18d-7779a5750445",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|63380000|c416c85d-ce29-4554-9e79-726459f79925|52b82c3e-16c8-42ba-b18d-7779a5750445",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|65920000|c416c85d-ce29-4554-9e79-726459f79925|d108eb3d-550b-40d7-aab0-5517ec06c3ab",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|68460000|c416c85d-ce29-4554-9e79-726459f79925|ee89d7b3-42c8-4a06-b4f5-67d6867d8de6",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|73540000|c416c85d-ce29-4554-9e79-726459f79925|b58189ae-eb45-4639-8054-98b22b0dba83",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|76080000|c416c85d-ce29-4554-9e79-726459f79925|d0527805-bd1d-48bf-ac46-4869c4ceeccb",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|78620000|c416c85d-ce29-4554-9e79-726459f79925|8b9a21d3-6a42-44c8-b411-e132963b02f0",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_over_copper|185999000|80136300|c484ec26-fc46-41c3-b7ef-9c4965f9e528|8b9a21d3-6a42-44c8-b411-e132963b02f0",
+          "Non-critical silkscreen outline overlap. Clipping during PCB manufacturing is acceptable."
+        ],
+        [
+          "silk_overlap|179740000|49350000|0bf31c1a-2e24-4457-8a13-dd9039f87ce4|7bb0f186-8a25-4ebd-b44d-ac7a88003612",
+          "Non-critical"
+        ],
+        [
+          "text_thickness|170850000|73550000|70d1bd6e-9c1b-4ea3-861b-56e11dc6b1e2|00000000-0000-0000-0000-000000000000",
+          "Intentional use of TrueType font for silkscreen lettering. Print quality and legibility to be verified on prototype hardware."
+        ],
+        [
+          "text_thickness|173100000|74900000|09263817-a05f-4e7f-be0d-b61f97271f37|00000000-0000-0000-0000-000000000000",
+          "Intentional use of TrueType font for silkscreen lettering. Print quality and legibility to be verified on prototype hardware."
+        ],
+        [
+          "text_thickness|186800000|76000000|240cd817-1e90-4f92-b957-994683af1f0e|00000000-0000-0000-0000-000000000000",
+          "Intentional use of TrueType font for silkscreen lettering. Print quality and legibility to be verified on prototype hardware."
+        ],
+        [
+          "text_thickness|186800000|77200000|3569b6a4-7c42-4488-a563-b719ae123578|00000000-0000-0000-0000-000000000000",
+          "Intentional use of TrueType font for silkscreen lettering. Print quality and legibility to be verified on prototype hardware."
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -94,10 +199,10 @@
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
-        "footprint_filters_mismatch": "ignore",
+        "footprint_filters_mismatch": "warning",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
-        "footprint_type_mismatch": "ignore",
+        "footprint_type_mismatch": "warning",
         "hole_clearance": "error",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
@@ -111,7 +216,7 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "ignore",
+        "missing_courtyard": "warning",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
@@ -133,7 +238,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "ignore",
+        "track_not_centered_on_via": "warning",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -155,9 +260,9 @@
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.15,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.15,
+        "min_silk_clearance": 0.1,
+        "min_text_height": 0.7,
+        "min_text_thickness": 0.1,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
@@ -710,7 +815,7 @@
   "sheets": [
     [
       "19136228-0862-4974-8c09-bbfd6116e876",
-      "coffee_millupcycle_pcb"
+      "coffee_mill_pcb"
     ]
   ],
   "text_variables": {},

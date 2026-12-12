@@ -2085,6 +2085,156 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Source\n"
+		(exclude_from_sim no)
+		(at 186.944 140.208 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "040a67c2-07f3-456f-bbb5-41015cf96eb1")
+	)
+	(text "VCC"
+		(exclude_from_sim no)
+		(at 68.834 137.414 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0c7dd40a-45ca-4798-b2fd-5c61c4392688")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 68.834 134.874 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1e82447b-5be2-47b6-a6af-ba86aba71a58")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 35.052 118.618 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "206f812b-5dfb-42a9-a12c-de794af57557")
+	)
+	(text "Gate"
+		(exclude_from_sim no)
+		(at 176.53 137.668 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "342a8979-db86-47c6-9705-e46ab1273d48")
+	)
+	(text "DT"
+		(exclude_from_sim no)
+		(at 35.052 123.444 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "397e364c-a5a0-4977-b2a9-07f4efe61da5")
+	)
+	(text "VCC"
+		(exclude_from_sim no)
+		(at 35.052 128.524 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8317ddd2-cbe7-47a3-a393-cd1fba921b53")
+	)
+	(text "VCC"
+		(exclude_from_sim no)
+		(at 114.554 68.834 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "94e7b842-c79d-4124-a091-cf69cca21714")
+	)
+	(text "SCK"
+		(exclude_from_sim no)
+		(at 68.834 132.334 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9eaa0bc5-2299-49e0-ae9e-015319271594")
+	)
+	(text "CLK"
+		(exclude_from_sim no)
+		(at 35.052 120.904 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a371a00a-97af-4046-8eec-3138b91077ab")
+	)
+	(text "Drain"
+		(exclude_from_sim no)
+		(at 186.436 131.064 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ad9f46aa-231f-4b85-a104-44e7e2ea3150")
+	)
+	(text "SW"
+		(exclude_from_sim no)
+		(at 35.052 125.984 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b986d410-49cd-41b3-b5af-50eefd1cf5f2")
+	)
+	(text "original_start_button "
+		(exclude_from_sim no)
+		(at 107.188 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cf95b32c-99bc-4aef-923c-abc72e28e241")
+	)
+	(text "SDA"
+		(exclude_from_sim no)
+		(at 68.834 129.794 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e2929439-4641-4078-99d5-4ab3e03fd31b")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 114.554 71.374 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f060c553-33e6-4835-85fd-a1fbb9629e38")
+	)
 	(junction
 		(at 142.24 100.33)
 		(diameter 0)
@@ -2246,6 +2396,34 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8f23074-1e9e-492e-9786-ded81e7d2260")
+	)
+	(no_connect
+		(at 137.16 128.27)
+		(uuid "0aedf990-10f7-4f66-ad5f-67ee33186083")
+	)
+	(no_connect
+		(at 110.49 100.33)
+		(uuid "3ae4a5b8-1efc-4833-9197-d522a35fe45e")
+	)
+	(no_connect
+		(at 137.16 113.03)
+		(uuid "6546844b-177e-4fe3-a346-464136221c8e")
+	)
+	(no_connect
+		(at 118.11 100.33)
+		(uuid "686af70d-7188-485c-a14a-ab1a55cbecfb")
+	)
+	(no_connect
+		(at 114.3 100.33)
+		(uuid "7fb94230-ac47-4f2b-8634-42653c50acaf")
+	)
+	(no_connect
+		(at 113.03 144.78)
+		(uuid "8e1a7a63-5021-4955-9612-7edca2709c20")
+	)
+	(no_connect
+		(at 137.16 124.46)
+		(uuid "cf39b6b3-a748-4ea1-9430-6ed93a1fa612")
 	)
 	(wire
 		(pts
@@ -2469,6 +2647,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 66.04) (xy 127 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e3745f-2ca1-4c8d-8393-bf5bc51eac3c")
+	)
+	(wire
+		(pts
 			(xy 142.24 113.03) (xy 142.24 116.84)
 		)
 		(stroke
@@ -2546,16 +2734,6 @@
 			(type default)
 		)
 		(uuid "54a906d2-a414-41ff-96ae-bcdb3f4c187d")
-	)
-	(wire
-		(pts
-			(xy 127 66.04) (xy 121.92 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5826318d-6570-42c0-a666-9f29a813c380")
 	)
 	(wire
 		(pts
@@ -3077,156 +3255,6 @@
 		)
 		(uuid "ffea91a5-893a-4c18-9236-656b5dd53571")
 	)
-	(label "DT"
-		(at 33.02 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "27a7fe4b-a874-46a7-912b-0f9c091115ee")
-	)
-	(label "GND"
-		(at 69.85 135.89 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "315e2397-b6ea-408b-986b-4e11b27ade38")
-	)
-	(label "Gate"
-		(at 173.99 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3b8952bd-4e4d-4075-9a4f-96daca5ddca2")
-	)
-	(label "Source"
-		(at 182.88 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "586fe6f9-ab81-4ea8-9f91-c51dd7c4473f")
-	)
-	(label "VCC"
-		(at 69.85 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "59979c75-3eb2-4a33-b24a-59c82606e79e")
-	)
-	(label "VCC"
-		(at 111.76 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6fb8bf86-9459-4a34-9f25-39f1c61c0596")
-	)
-	(label "Drain"
-		(at 184.15 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "762c35da-34eb-4df6-a018-df704797a06f")
-	)
-	(label "VCC"
-		(at 31.75 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "777c648e-633b-4e90-9d6d-cf5cae4d2bdd")
-	)
-	(label "CLK"
-		(at 31.75 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d65064e-9422-4ff3-934e-a808a8cb1d43")
-	)
-	(label "SDA"
-		(at 69.85 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "81472e47-281b-4442-b6ad-d4d3f28e05ba")
-	)
-	(label "SCK"
-		(at 69.85 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "96b03858-f069-4289-bafe-329320039f02")
-	)
-	(label "GND"
-		(at 111.76 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99090ba0-eefd-414b-890b-271e47ad09cd")
-	)
-	(label "GND"
-		(at 31.75 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9b1d38c3-9e08-41ef-b252-bbe78193f708")
-	)
-	(label "original_start_button "
-		(at 96.52 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a804a872-ad8d-49a5-92f1-d4580c8572c0")
-	)
-	(label "SW"
-		(at 33.02 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d13d76c8-b3ad-4e1f-8116-2076b4eced5a")
-	)
 	(symbol
 		(lib_id "Device:R")
 		(at 171.45 140.97 0)
@@ -3311,7 +3339,7 @@
 			(uuid "fc2fd7b5-43f6-4f55-b701-018a7abd146c")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R1")
 					(unit 1)
@@ -3410,7 +3438,7 @@
 			(uuid "d2abe2a4-8a1e-4b11-84bb-f63816468f1e")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "J3")
 					(unit 1)
@@ -3503,7 +3531,7 @@
 			(uuid "c1b56c6c-3d91-4921-acfe-506f001f0e15")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R3")
 					(unit 1)
@@ -3596,7 +3624,7 @@
 			(uuid "b5cc8afd-0bba-42c0-b722-e2e3e4e38d9e")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R4")
 					(unit 1)
@@ -3743,7 +3771,7 @@
 			(uuid "60cb17d3-9470-4136-9c7f-e2ac78395525")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "U1")
 					(unit 1)
@@ -3835,7 +3863,7 @@
 			(uuid "dab05146-fba9-4540-9868-06b3cd899fba")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R5")
 					(unit 1)
@@ -3925,7 +3953,7 @@
 			(uuid "28ce3443-173b-409f-8aa4-fc7f5e8df962")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "C2")
 					(unit 1)
@@ -4015,7 +4043,7 @@
 			(uuid "f83e5770-c2a3-4d7d-a302-d4229543880f")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R2")
 					(unit 1)
@@ -4029,10 +4057,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "642a3601-86f9-4d39-851f-e7ca839a1db8")
 		(property "Reference" "J6"
@@ -4100,7 +4128,7 @@
 			(uuid "500cbc20-bd8f-478a-8cff-15aeb9c8295b")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "J6")
 					(unit 1)
@@ -4192,7 +4220,7 @@
 			(uuid "cd26ba31-f970-4dce-9227-b76608feccca")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R7")
 					(unit 1)
@@ -4285,7 +4313,7 @@
 			(uuid "737202db-f81a-4648-b60f-33f94b56bcec")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "J2")
 					(unit 1)
@@ -4357,7 +4385,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22962"
+		(property "LCSC Part #" "C4190"
 			(at 162.56 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -4375,7 +4403,7 @@
 			(uuid "b4eaf50b-03d5-4cf3-a875-06b556ed8e5e")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R8")
 					(unit 1)
@@ -4473,7 +4501,7 @@
 			(uuid "1b2d32dc-7626-4e95-9711-26d11b62439f")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "J1")
 					(unit 1)
@@ -4572,7 +4600,7 @@
 			(uuid "42ab8dbd-8f90-48b5-88f2-fb530711b341")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "Q1")
 					(unit 1)
@@ -4603,7 +4631,7 @@
 			)
 		)
 		(property "Value" "10 kOhm"
-			(at 59.182 128.27 0)
+			(at 58.928 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4664,7 +4692,7 @@
 			(uuid "824e4b02-f07e-419b-b78b-5a4d6a5332a7")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "R6")
 					(unit 1)
@@ -4756,7 +4784,7 @@
 			(uuid "329dc4ec-1bd3-4f2b-9228-d825daf1ab65")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "J4")
 					(unit 1)
@@ -4846,7 +4874,7 @@
 			(uuid "209ed887-4518-450a-a41e-cd76d98d0b74")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "C1")
 					(unit 1)
@@ -4938,7 +4966,7 @@
 			(uuid "95d107cc-1b6f-4399-b070-c7af4d4e2d51")
 		)
 		(instances
-			(project "coffee_millupcycle_pcb"
+			(project "coffee_mill_pcb"
 				(path "/19136228-0862-4974-8c09-bbfd6116e876"
 					(reference "J5")
 					(unit 1)
